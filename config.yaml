@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/runkids/skillshare/main/schemas/config.schema.json
+source: /home/lotsik/.config/skillshare/skills
+extras_source: /home/lotsik/.config/skillshare/extras
+mode: symlink
+targets:
+  claude:
+    skills:
+      path: /home/lotsik/.claude/skills
+  cline:
+    skills:
+      path: /home/lotsik/.agents/skills
+  codex:
+    skills:
+      path: /home/lotsik/.codex/skills
+  droid:
+    skills:
+      path: /home/lotsik/.factory/skills
+  hermes:
+    skills:
+      path: /home/lotsik/.hermes/skills
+  universal:
+    skills:
+      path: /home/lotsik/.agents/skills
+  warp:
+    skills:
+      path: /home/lotsik/.agents/skills
+  witsy:
+    skills:
+      path: /home/lotsik/.agents/skills
+ignore:
+  - '**/.DS_Store'
+  - '**/.git/**'
+audit:
+  block_threshold: CRITICAL
